@@ -1,9 +1,18 @@
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
 <app-navbar-catalog></app-navbar-catalog>
 
+<div class="filter-control">
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-filter" viewBox="0 0 16 16">
+    <path d="M6 10.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5m-2-3a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m-2-3a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5"/>
+  </svg>
+
+  <span>Filtrar</span>
+
+  <select aria-label="Filtrar productos por categoría" [(ngModel)]="selectCategories">
+    <option value="todas">Todas las categorías</option>
+    <option value="tech">Tecnología</option>
+  </select>
+</div>
+<p class="product-filted"> Productos encontrados: {{filterProducts.length}} </p>
 <section class="products-grid">
   @for (product of products; track product.id) {
     <app-product-card [product]="product" />

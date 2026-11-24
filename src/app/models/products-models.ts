@@ -4,5 +4,6 @@ export interface Products {
     price: number;
     category: string;
     image: string[];
-    description: string;
+    description: string[];
+    marca: string;
 }

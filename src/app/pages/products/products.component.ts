@@ -4,14 +4,26 @@ import { ProductCardComponent } from '../../shared/components/product-card/produ
 import { PRODUCTS } from '../../data/products';
 import { Products } from '../../models/products-models';
 import { NavbarCatalog } from '../../shared/components/navbar-catalog/navbar-catalog';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-products.component',
-  imports: [ProductCardComponent, NavbarCatalog],
+  imports: [ProductCardComponent, NavbarCatalog, FormsModule],
   templateUrl: './products.component.html',
   styleUrl: './products.component.css'
 })
 export class ProductsPageComponent {
   constructor(private router:Router){}
   products: Products[] = PRODUCTS;
+  selectCategories = 'todas';
+
+  get filterProducts() {
+    if (this.selectCategories === 'todas') {
+      return this.products;
+    }
+
+    return this.products.filter (
+      product => product.category === this.selectCategories
+    );
+  }
 }
