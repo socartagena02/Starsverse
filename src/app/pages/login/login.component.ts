@@ -34,7 +34,7 @@ export class LoginComponent {
   onSubmit() {
     if (this.loginForm.valid) {
       console.log('Formulario válido', this.loginForm.value);
-      this.router.navigate(['/home']);
+      this.router.navigate(['/product']);
   
     } else {
       this.loginForm.markAllAsTouched();
