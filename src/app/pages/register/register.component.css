@@ -24,7 +24,6 @@ form {
   padding: 0.75rem 1rem;
   font-size: 1rem;
   line-height: 1.5;
-  color: #5477b3;
   background-color: #fff;
   background-clip: padding-box;
   border: 1px solid #e2e8f0;
@@ -69,14 +68,14 @@ form {
   text-decoration: none;
   vertical-align: middle;
   cursor: pointer;
-  background-color: #54ABA9;
+  background-color: var(--button);
   border: 1px solid transparent;
   border-radius: 6px;
   transition: all 0.15s ease-in-out;
 }
 
 .btn-primary:hover {
-  background-color: #358B89;
+  background-color: #d4369a;
 }
 
 .links {
@@ -92,6 +91,22 @@ form {
 
 .links a:hover {
   color: #c080a8;
+  text-decoration: underline;
+}
+
+.btn-login {
+  margin-bottom: 10px;
+}
+
+.li-login {
+  text-decoration: none;
+  color: var(--text-secundary);
+  font-size: 14px;
+  transition: color 0.15s ease-in-out;
+}
+
+.li-login:hover {
+  color: #807580;
   text-decoration: underline;
 }
 
