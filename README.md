@@ -11,10 +11,10 @@ Sistema de e-commerce con autenticación de usuarios, validación de formularios
 ![paginaInicial](src/assets/img/home.png)
 
 ### Inicio sesión
-![inicioSesion](src/assets/img/inicioSesion.png)
+![inicioSesion](src/assets/img/login.png)
 
 ### Registro
-![RegistroUsuario](src/assets/img/registroUsuario.png)
+![RegistroUsuario](src/assets/img/register.png)
 
 ## Mockup
 https://www.figma.com/proto/hY4sZBYpyMx0Vtl3FuN8WJ/Stars-verse--project?node-id=0-1&t=TaHRrRAv3oqUz6K5-1
