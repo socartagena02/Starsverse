@@ -5,10 +5,11 @@ import { PRODUCTS } from '../../data/products';
 import { Products } from '../../models/products-models';
 import { NavbarCatalog } from '../../shared/components/navbar-catalog/navbar-catalog';
 import { FormsModule } from '@angular/forms';
+import { Footer } from '../../shared/footer/footer';
 
 @Component({
   selector: 'app-products.component',
-  imports: [ProductCardComponent, NavbarCatalog, FormsModule],
+  imports: [ProductCardComponent, NavbarCatalog, FormsModule, Footer],
   templateUrl: './products.component.html',
   styleUrl: './products.component.css'
 })

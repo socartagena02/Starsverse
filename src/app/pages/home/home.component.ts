@@ -7,9 +7,11 @@ import { CategoryCard } from '../../shared/components/category-card/category-car
 
 import { PRODUCTS } from '../../data/products';
 import { CATEGORIES } from '../../data/categories';
+import { Footer } from '../../shared/footer/footer';
+
 @Component({
   selector: 'app-home',
-  imports: [NavbarComponent, ProductCardComponent, CategoryCard],
+  imports: [NavbarComponent, ProductCardComponent, CategoryCard, Footer],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'
 })

@@ -5,11 +5,12 @@ import { ActivatedRoute } from '@angular/router';
 import { Products } from '../../models/products-models';
 import { PRODUCTS } from '../../data/products';
 import { NavbarCatalog } from '../../shared/components/navbar-catalog/navbar-catalog';
+import { Footer } from '../../shared/footer/footer';
 
 @Component({
   selector: 'app-product-detail',
   standalone: true,
-  imports: [CurrencyPipe, NavbarCatalog],
+  imports: [CurrencyPipe, NavbarCatalog, Footer],
   templateUrl: './product-detail.html',
   styleUrl: './product-detail.css',
 })
