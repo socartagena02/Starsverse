@@ -12,4 +12,16 @@ import { Products } from "../../../models/products-models";
 
 export class ProductCardComponent {
     @Input({ required: true }) product!: Products;
+    
+    get discountPercentage(): number {
+        if (!this.product.precioOriginal || this.product.precioOriginal <= this.product.price){
+            return 0;
+        }
+        return Math.round(
+            ((this.product.precioOriginal - this.product.price)/ this.product.precioOriginal)*100
+        );
+    }
+    get isComingSoon(): boolean {
+        return this.product.isCommingSoon == true && this.product.isAvailable === false;
+    }
 }

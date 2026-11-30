@@ -4,7 +4,7 @@ export const PRODUCTS:Products[] = [
     {
         id: 1,
         name:"Audífonos Wireless Sennheiser Momentum",
-        price: 400000,
+        price: 350000,
         category: "tech",
         image: [
             "/assets/img/audifono1.webp"
@@ -16,11 +16,14 @@ export const PRODUCTS:Products[] = [
             "Accesorios incluidos: viene con un estuche rígido de transporte, cable de carga USB-C y cable auxiliar de audio."
         ],
         marca: "Sennheiser",
+        precioOriginal: 400000,
+        fechaAgregado: "2026-11-23",
+        isAvailable: true,
     },
     {
         id: 2,
         name:"Smartphone Iphone desplegable",
-        price: 2500000,
+        price: 2499990,
         category: "smartphone",
         image: [
             "/assets/img/iphoneDuo.webp"
@@ -31,11 +34,15 @@ export const PRODUCTS:Products[] = [
             "Cámaras y seguridad: incluye doble cámara trasera Fusion de 48 MP (principal y ultra gran angular) y lector de huellas Touch ID en el botón lateral en lugar de Face ID."
         ],
         marca: "Apple",
+        precioOriginal: 2500000,
+        fechaAgregado: "2026-11-23",
+        isAvailable: true,
+        releaseDate: "2026-10-23",
     },
     {
         id: 3,
-        name:"ASUS ROG Strix G18 notebook",
-        price: 3100000,
+        name:"ASUS ROG Strix SCAR 18 notebook (2026)",
+        price: 5899990,
         category: "tech",
         image: [
             "/assets/img/asusRog.png"
@@ -48,12 +55,17 @@ export const PRODUCTS:Products[] = [
             "RAM: Memoria DDR5 Hasta 128GB",
             "Almacenamiento: PCle 5.0 de 4TB en RAID 0",
         ],
-        marca: "Asus rog",
+        marca: "Asus",
+        precioOriginal: 6999990,
+        fechaAgregado: "2026-11-23",
+        isAvailable: true,
+        releaseDate: "Q1 2026"
+
     },
     {
         id: 4,
         name:"Smartphone Samsung Galaxy S26 Ultra 5G",
-        price: 1619990,
+        price: 1048897,
         category: "Smartphone",
         image: [
             "/assets/img/samsung_galaxy_s26.webp"
@@ -64,11 +76,16 @@ export const PRODUCTS:Products[] = [
             "Potencia y batería: lleva el procesador Snapdragon 8 Elite Gen 5 (3 nm), 12 GB de RAM, resistencia IP68 y batería de 5.000 mAh con hasta 31 horas de reproducción de video."
         ],
         marca: "Samsung",
+        precioOriginal: 1619990,
+        fechaAgregado: "2026-11-23",
+        isAvailable: true,
+        releaseDate: "2026-02-25"
+
     },
     {
         id: 5,
         name:"Smartphone Iphone 18 pro max",
-        price: 1669990,
+        price: 1599990,
         category: "Smartphone",
         image: [
             "/assets/img/Iphone18pro_max.jpg"
@@ -79,6 +96,10 @@ export const PRODUCTS:Products[] = [
             "Potencia y batería: funciona con el chip A20 Pro de 2 nm, 12 GB de RAM y alcanza hasta 45 horas de reproducción de video con carga rápida al 50 % en unos 15 minutos."
         ],
         marca: "Apple",
+        precioOriginal: 1869990,
+        fechaAgregado: "2026-11-24",
+        isAvailable: true,
+        releaseDate: "2026-09-22"
     },
     {
         id: 6,
@@ -96,6 +117,10 @@ export const PRODUCTS:Products[] = [
            "Resistencia y biometría: incluye certificación IP68 contra agua y polvo, lector de huellas ultrasónico en pantalla y refrigeración 3D IceLoop."
         ],
         marca: "Xiaomi",
+        fechaAgregado: "2026-11-24",
+        isCommingSoon: true,
+        releaseDate: "2026-12-15",
+        isAvailable: false,
     },
     {
         id: 7,
@@ -111,11 +136,15 @@ export const PRODUCTS:Products[] = [
             "Pantalla interna de 8 pulgadas: panel desplegable Dynamic AMOLED 2X con bordes muy delgados y cámara frontal perforada en la mitad derecha.",
         ],
         marca: "Samsung",
+        precioOriginal: 2799990,
+        fechaAgregado: "2026-11-24",
+        isAvailable: true,
+        releaseDate: "2026-08-07"
     },
     {
         id: 8,
         name:"Smartphone Honor 600 512GB Naranja",
-        price: 1019990, 
+        price: 679990, 
         category: "Smartphone",
         image: [
             "/assets/img/honor600_naranja.jpg"
@@ -125,6 +154,10 @@ export const PRODUCTS:Products[] = [
             "Módulo de cámaras vertical: tres lentes alineados en el borde superior izquierdo, liderados por el sensor principal de 200 MP.",
             "Pantalla interna de 8 pulgadas: panel desplegable Dynamic AMOLED 2X con bordes muy delgados y cámara frontal perforada en la mitad derecha.",
         ],
-        marca: "Samsung",
+        marca: "Honor",
+        precioOriginal: 749990,
+        fechaAgregado: "2026-11-24",
+        isAvailable: true,
+        releaseDate: "2026-06-23"
     },
 ];

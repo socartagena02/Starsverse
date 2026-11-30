@@ -2,8 +2,8 @@
     padding: 20px;
     width: 100%;
     background-color: #ffffff;
-    box-shadow:  0 4px 12px rgba(0, 0, 0, 0.08);
-    border-radius: 8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
     box-sizing: border-box;
     overflow: hidden;
     min-width: 0;
@@ -19,29 +19,98 @@
     width: 100%;
     height: 190px;
     object-fit: contain;
-    display: block; 
+    display: block;
 }
 
 .product-card h3 {
     font-size: 1.5rem;
     line-height: 1.4;
-    min-height: 2.0rem;
+    min-height: 2rem;
     margin: 0 0 12px;
 }
 
 .product-footer {
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.discount-info {
+    display: flex;
+    align-items: center;
     gap: 8px;
 }
 
-.product-footer p {
-    margin: 0;
+.original-price {
+    text-decoration: line-through;
+    color: #bab7b7;
+    font-size: 0.9rem;
+}
+
+.discount-badge {
+    background-color: #ffd2f3;
+    color: #6b3d55;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 20px;
+}
+
+.current-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #242027;
+}
+
+.product-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.btn-add-cart {
+    background: transparent;
+    color: #242027;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: none;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-add-cart:hover {
+    transform: translateY(-2px);
+}
+
+.btn-add-cart:active {
+    transform: scale(0.95);
 }
 
 .ver-producto {
-    margin-left: auto;
     color: var(--text-secundary);
     text-decoration: none;
+    white-space: nowrap;
+}
+
+.comming-soon-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #BD2885;
+    white-space: nowrap;
 }
