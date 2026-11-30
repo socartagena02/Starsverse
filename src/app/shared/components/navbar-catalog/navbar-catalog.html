@@ -1,17 +1,44 @@
-<nav class="navbar navbar-expand-lg">
-  <div class="container-fluid d-flex justify-content-between align-items-center">
-    <a class="navbar-brand fw-bold" href="/home">Starsverse</a>
-    <div class="d-flex flex-grow-1 justify-content-center align-items-center search-wrapper">
-      <div class="search-container d-flex align-items-center gap-3">
-        <div class="input-group-pill">
-          <input type="text" placeholder="Busqueda">
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" routerLink="/home">
+        Starsverse
+      </a>
+      <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarCatalogo"
+            aria-controls="navbarCatalogo"
+            aria-expanded="false"
+            aria-label="Abrir menú">
+
+            <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCatalogo">
+            <div class="navbar-content">
+                <div class="nav-links">
+                    <a href="/" class="nav-link">Inicio</a>
+                    <a href="/support" class="nav-link">Soporte</a>
+                </div>
+                <div class="search-wrapper">
+                    <div class="search-container">
+                        <div class="input-group-pill">
+                            <input type="text" placeholder="Buscar productos...">
+                            <i class="bi bi-search icon-btn"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="navbar-actions">
+                    <a routerLink="/shopping-cart" class="carrito-link">
+                        <i class="bi bi-cart3"></i>
+                    </a>
+                    <button class="btn-iniciar">
+                        Iniciar sesión
+                    </button>
+                </div>
+
+            </div>
         </div>
-        <a href="/support" class="nav-link">Soporte</a>
-        <a href="#" class="carrito-link" aria-label="Carrito de compras">
-          <i class="bi bi-cart"></i>
-        </a> 
-        <button type="button" class="btn-iniciar" (click)="goToLogin()">Inicia sesión</button>
-      </div>
     </div>
-  </div>
 </nav>
