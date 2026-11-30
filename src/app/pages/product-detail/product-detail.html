@@ -1,0 +1,74 @@
+<app-navbar-catalog></app-navbar-catalog>
+@if (product; as p) {
+    <section class="product-detail">
+
+        <div class="product-gallery">
+            <div class="main-image">
+                <img [src]="p.image[selectedImage]" [alt]="p.name">
+            </div>
+
+            <div class="thumbnail-list">
+                @for (img of p.image; track $index) {
+                    <button
+                        class="thumbnail"
+                        [class.active]="selectedImage === $index"
+                        (click)="selectImage($index)">
+                        <img [src]="img" [alt]="p.name">
+                    </button>
+                }
+            </div>
+        </div>
+
+        <div class="product-info">
+            <span class="product-brand">{{ p.marca }}</span>
+            <h1>{{ p.name }}</h1>
+
+            @if (discountPercentage > 0) {
+                <div class="discount-info">
+                    <span class="original-price">
+                        {{ p.precioOriginal | currency:'CLP':'symbol':'1.0-0' }}
+                    </span>
+                    <span class="discount-badge">
+                        -{{ discountPercentage }}%
+                    </span>
+                </div>
+            }
+
+            <p class="current-price">
+                {{ p.price | currency:'CLP':'symbol':'1.0-0' }}
+            </p>
+
+            @if (p.isCommingSoon) {
+                <p class="availability coming-soon">Próximamente</p>
+            } @else if (!p.isAvailable) {
+                <p class="availability unavailable">Producto no disponible</p>
+            } @else {
+                <p class="availability available">Disponible</p>
+            }
+
+            @if (!p.isCommingSoon && p.isAvailable) {
+                <div class="purchase-actions">
+                    <div class="quantity-control">
+                        <button (click)="decreaseQuantity()">−</button>
+                        <span>{{ quantity }}</span>
+                        <button (click)="increaseQuantity()">+</button>
+                    </div>
+
+                    <button class="add-cart-btn">
+                        <i class="bi bi-cart"></i>
+                    </button>
+                </div>
+            }
+
+            <div class="product-description">
+                <h2>Descripción</h2>
+
+                @for (item of p.description; track $index) {
+                    <p>{{ item }}</p>
+                }
+            </div>
+        </div>
+    </section>
+} @else {
+    <p class="product-not-found">Producto no encontrado.</p>
+}

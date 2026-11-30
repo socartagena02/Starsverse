@@ -7,6 +7,7 @@ import { ShoppingCartComponent } from './pages/shopping_cart/shopping-cart.compo
 import { ProductsPageComponent } from './pages/products/products.component';
 import { SupportComponent } from './pages/support/support.component';
 import { ChangePasswordComponent } from './pages/change-password/change-password.component';
+import { ProductDetail } from './pages/product-detail/product-detail';
 
 export const routes: Routes = [
    { 
@@ -45,6 +46,9 @@ export const routes: Routes = [
   {
     path: 'forgot-password',
     component: ChangePasswordComponent
+  },
+  {
+    path: 'product/:id',
+    component: ProductDetail
   }
-    
 ];
