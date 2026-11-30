@@ -1,13 +1,16 @@
+@import 'bootstrap-icons/font/bootstrap-icons.css';
 :root{
     --background-color: #FFFFFF;
     --button: #BD2885;
     --primary: #E8A8C1;
-    --secundary: #F7F3F6;
+    --secundary: #efd8e9;
     --navbar: #242027;
     --text-primary: #fffaff;
     --text-secundary: #625963;
+    --card: #fffcfd;
 }
 
 body {
     background-color: var(--background-color);
+    scroll-behavior: smooth;
 }
