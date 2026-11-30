@@ -1,3 +1,9 @@
+section {
+  background-color: #fffefd;
+  margin-top: 30px;
+  margin-left: 20px;
+}
+
 .container-flex {
   background: #ffdcf2;
   max-width: 1550px;
@@ -9,23 +15,13 @@
   align-items: center;
   justify-content: space-between;
   padding: 0 48px;
-  border-radius: 16px; /* Opcional: le da un toque moderno estilo retail */
   overflow: hidden;
 }
 
 .container-text {
   max-width: 600px;
   z-index: 2;
-}
-
-.badge {
-  display: inline-block;
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--button);
-  margin-bottom: 12px;
+  margin-top: 20px;
 }
 
 .title {
@@ -80,4 +76,48 @@
 .oferts:hover {
   color: #df45a4;
   transform: translateY(-2px);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width:992px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width:576px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+  .categories-section {
+    padding: 40px 5%;
+  }
+
+  .categories-section h2 {
+    font-size: 1.7rem;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .category-image {
+    height: 180px;
+  }
 }

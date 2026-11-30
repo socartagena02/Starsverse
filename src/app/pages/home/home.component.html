@@ -1,13 +1,49 @@
 <app-navbar></app-navbar>
 
-<div class="container-flex">
-  <div class="container-text">
-    <span class="badge"></span>
-    <h1 class="title">La tecnología que quieres, <span>al siguiente nivel</span></h1>
-    <p class="subtitle">Descubre lo último en smartphones, notebooks gamer y audio de alta fidelidad con despacho rápido.</p>
-    
-    <div class="button-group">
-      <button class="categories">Ver catálogo</button>
-      <button class="oferts">Ofertas destacadas</button>
+<section class="container-flex">
+    <div class="container-text">
+      <h1 class="title">La tecnología que quieres, <span>al siguiente nivel</span></h1>
+      <p class="subtitle">Descubre lo último en smartphones, notebooks gamer y audio de alta fidelidad con despacho rápido.</p>
+      
+      <div class="button-group">
+        <button class="categories">Ver catálogo</button>
+        <button class="oferts">Ofertas destacadas</button>
+      </div>
+      </div>
+</section>
+ <section id="categories" class="categories-section">
+    <h2>Explora nuestras categorías</h2>
+    <p>Encuentra lo que necesitas</p>
+    <div class="categories-grid">
+      @for (category of categories; track category.id) {
+        <app-category-card [category]="category"></app-category-card>
+      }
     </div>
-  </div> 
+</section>
+ <section id="products" class="featured-product">
+    <h2>Productos destacados</h2>
+    <p>Lo que está marcando en tendencia</p>
+    <div class="product-grid">
+      @for (product of featuredProduct; track product.id) {
+        <app-product-card [product]="product"></app-product-card>
+      }
+    </div>
+</section>
+<section id="new-arrive" class="product-section new-section">
+  <h2>Novedades</h2>
+  <p>Descubre lo último que llegó Starsverse</p>
+  <div class="product-grid">
+    @for (product of newProduct; track product.id) {
+      <app-product-card [product]="product"></app-product-card>
+    }
+  </div>
+</section>
+<section id="comming-soon" class="comming-soon">
+  <h2>Proximamente</h2>
+  <p>Prepárate para lo que viene</p>
+   <div class="product-grid">
+    @for (product of comingSoonProducts; track product.id) {
+      <app-product-card [product]="product"></app-product-card>
+    }
+  </div>
+</section>
