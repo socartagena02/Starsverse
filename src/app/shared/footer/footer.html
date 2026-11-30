@@ -1,0 +1,53 @@
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>Starsverse</h2>
+            <p>
+                Tecnología que conecta con tu universo.
+                Descubre productos que llevan tu experiencia al siguiente nivel.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="/">Inicio</a></li>
+                <li><a href="/product">Productos</a></li>
+                <li><a [routerLink]="['/home']" fragment="new-arrive">Llegados</a></li>
+                <li><a [routerLink]="['/home']"  fragment="comming-soon">Próximamente</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-links">
+            <h3>Categorías</h3>
+            <ul>
+                <li><a href="#">Smartphones</a></li>
+                <li><a href="#">Computadores</a></li>
+                <li><a href="#">Audio</a></li>
+                <li><a href="#">Accesorios</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-links">
+            <h3>Contacto</h3>
+            <ul>
+                <li>
+                    <a href="#">
+                        <i class="bi bi-envelope"></i>
+                        Contáctanos
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="bi bi-question-circle"></i>
+                        Ayuda
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© {{ currentYear }} Starsverse. Todos los derechos reservados.</p>
+    </div>
+</footer>
