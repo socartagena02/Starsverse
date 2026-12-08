@@ -74,4 +74,7 @@ export class CartService {
   clearCart(): void {
     this.updateCart([]);
   }
+  getCartItems(): cartItem[] {
+    return this.cartSubject.value;
+  }
 }

@@ -1,1 +1,93 @@
-<p>shopping-cart works!</p>
+<app-navbar></app-navbar>
+<section class="shopping-cart">
+    <h1>Carrito</h1>
+    @if (cartItem$ |async; as items) {
+        @if (items.length === 0) {
+            <div class="empty-cart">
+                <i class="bi bi-x-lg"></i>
+                <h2>El carrito está vacio</h2>
+                <p>Agrega productos</p>
+            </div>
+        }@else {
+            @for (item of items; track item.product.id) {
+                <article class="shopping-cart-item">
+                    <img [src]="item.product.image[0]" [alt]="item.product.name">
+                    <div>
+                        <h3>{{ item.product.name }}</h3>
+                        <p>
+                            {{ item.product.price | currency:'CLP': 'symbol':'1.0-0' }}
+                        </p>
+                        <span>Cantidad: {{ item.quantity }}</span>
+                    </div>
+                </article>
+            }
+            <div class="Cart-summary">
+                <span>Subtotal</span>
+                <strong>
+                    {{ (totalPice$ | async) ?? 0 | currency:'CLP':'symbol':'1.0-0' }}               
+                </strong>
+                <button class="checkout btn" (click)="openCheckout()">
+                    Continuar con el pago
+                </button>
+            </div>
+        }
+    } 
+</section>
+
+@if (isCheckOpen) {
+    <div class="checkout-overlay" (click)="closeCkeckout()">
+        <section
+        class="checkout-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="checkout-title"
+        (click)="$event.stopPropagation()">
+        <header class="checkout-header">
+            <h2 id="checkout-title">Resumen de la compra</h2>
+            <button type="button" (click)="closeCkeckout()" aria-label="Cerrar">
+                <i class="bi bi-x-lg"></i>
+            </button>
+
+        </header>
+        <div class="checkout-body">
+
+        <p>Revisa tu pedido antes de continuar.</p>
+
+        @if (cartItem$ | async; as items) {
+          @for (item of items; track item.product.id) {
+            <div class="checkout-item">
+              <span>{{ item.product.name }} × {{ item.quantity }}</span>
+
+              <strong>
+                {{ item.product.price * item.quantity
+                  | currency:'CLP':'symbol':'1.0-0' }}
+              </strong>
+            </div>
+          }
+        }
+
+        <div class="checkout-total">
+          <span>Total</span>
+          <strong>
+            {{ ( totalPice$ | async) ?? 0
+              | currency:'CLP':'symbol':'1.0-0' }}
+          </strong>
+        </div>
+
+      </div>
+      <footer class="checkout-footer">
+        <button type="button" class="back-btn" (click)="closeCkeckout()">
+          Volver
+        </button>
+
+        <button type="button" class="confirm-btn" disabled>
+          Continuar al pago
+        </button>
+      </footer>
+
+      <p class="checkout-notice">
+        La integración de pago se implementará posteriormente.
+      </p>
+    </section>
+  </div>
+}
