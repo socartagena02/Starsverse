@@ -23,7 +23,7 @@ export class ProductDetail implements OnInit {
   quantity = 1;
 
   ngOnInit(): void {
-    const id = Number(this.route.snapshot.paramMap.get('id'));
+    const id = String(this.route.snapshot.paramMap.get('id'));
 
     this.product = PRODUCTS.find(p => p.id === id);
   }

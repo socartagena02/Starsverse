@@ -2,7 +2,7 @@ import { Products } from '../models/products-models';
 
 export const PRODUCTS:Products[] = [
     {
-        id: 1,
+        id: "audífonos-Sennheiser",
         name:"Audífonos Wireless Sennheiser Momentum",
         price: 350000,
         category: "tech",
@@ -21,7 +21,7 @@ export const PRODUCTS:Products[] = [
         isAvailable: true,
     },
     {
-        id: 2,
+        id: "smartphone-iphone",
         name:"Smartphone Iphone desplegable",
         price: 2499990,
         category: "smartphone",
@@ -40,7 +40,7 @@ export const PRODUCTS:Products[] = [
         releaseDate: "2026-10-23",
     },
     {
-        id: 3,
+        id: "asus-rog-strix-scar-18",
         name:"ASUS ROG Strix SCAR 18 notebook (2026)",
         price: 5899990,
         category: "tech",
@@ -63,7 +63,7 @@ export const PRODUCTS:Products[] = [
 
     },
     {
-        id: 4,
+        id: "samsung-galaxy-s26-ultra",
         name:"Smartphone Samsung Galaxy S26 Ultra 5G",
         price: 1048897,
         category: "Smartphone",
@@ -83,7 +83,7 @@ export const PRODUCTS:Products[] = [
 
     },
     {
-        id: 5,
+        id: "iphone-18-pro-max",
         name:"Smartphone Iphone 18 pro max",
         price: 1599990,
         category: "Smartphone",
@@ -102,7 +102,7 @@ export const PRODUCTS:Products[] = [
         releaseDate: "2026-09-22"
     },
     {
-        id: 6,
+        id: "smartphone-xiaomi-18-pro-max",
         name:"Smartphone Xiaomi 18 pro max",
         price: 0, // Aún no sale
         category: "Smartphone",
@@ -123,7 +123,7 @@ export const PRODUCTS:Products[] = [
         isAvailable: false,
     },
     {
-        id: 7,
+        id: "samsung-galaxy-Z-fold8-ultra",
         name:"Smartphone Samsung Galaxy Z Fold8 Ultra 5G",
         price: 2609990, 
         category: "Smartphone",
@@ -142,7 +142,7 @@ export const PRODUCTS:Products[] = [
         releaseDate: "2026-08-07"
     },
     {
-        id: 8,
+        id: "honor-600",
         name:"Smartphone Honor 600 512GB Naranja",
         price: 679990, 
         category: "Smartphone",
