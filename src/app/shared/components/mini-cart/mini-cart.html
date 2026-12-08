@@ -1,0 +1,73 @@
+@if (isOpen) {
+  <div class="cart-backdrop" (click)="close()"></div>
+}
+
+<aside class="cart-drawer" [class.open]="isOpen" aria-label="Carrito de compras">
+  <div class="drawer-header">
+    <h2>Carrito</h2>
+    <button type="button" class="close-btn" (click)="close()" aria-label="Cerrar carrito">
+      <i class="bi bi-x-lg"></i>
+    </button>
+  </div>
+
+  <div class="drawer-body">
+    @if (cartItems$ | async; as items) {
+      @if (items.length === 0) {
+        <div class="empty-cart">
+          <i class="bi bi-cart-x"></i>
+          <p>El carrito está vacío por ahora.</p>
+          <button type="button" class="btn-secondary" (click)="close()">
+            Seguir viendo productos
+          </button>
+        </div>
+      } @else {
+        <ul class="cart-list">
+          @for (item of items; track item.product.id) {
+            <li class="cart-item">
+              <img
+                [src]="item.product.image[0]"
+                [alt]="item.product.name"
+                class="item-img"
+              />
+
+              <div class="item-info">
+                <h4>{{ item.product.name }}</h4>
+                <span class="item-price">
+                  {{ item.product.price | currency:'CLP':'symbol':'1.0-0' }}
+                </span>
+
+                <div class="item-controls">
+                  <div class="qty-box">
+                    <button type="button" (click)="decrease(item.product.id, item.quantity)">-</button>
+                    <span>{{ item.quantity }}</span>
+                    <button type="button" (click)="increase(item.product.id, item.quantity)">+</button>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="remove-btn"
+                    (click)="remove(item.product.id)"
+                    aria-label="Eliminar producto"
+                  >
+                    <i class="bi bi-trash"></i>
+                  </button>
+                </div>
+              </div>
+            </li>
+          }
+        </ul>
+      }
+    }
+  </div>
+
+  <div class="drawer-footer">
+    <div class="subtotal-row">
+      <span>Subtotal</span>
+      <strong>{{ (totalPrice$ | async) ?? 0 | currency:'CLP':'symbol':'1.0-0' }}</strong>
+    </div>
+
+    <a routerLink="/shopping-cart" class="btn-checkout" (click)="close()">
+      Ir al carrito
+    </a>
+  </div>
+</aside>

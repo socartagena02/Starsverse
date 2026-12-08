@@ -30,9 +30,19 @@
                     </div>
                 </div>
                 <div class="navbar-actions">
-                    <a routerLink="/shopping-cart" class="carrito-link">
+                    <button
+                        type="button"
+                        class="carrito-link"
+                        (click)="isMiniCartOpen = true"
+                        aria-label="Abrir carrito"
+                        >
                         <i class="bi bi-cart3"></i>
-                    </a>
+                        </button>
+
+                        <app-mini-cart
+                        [isOpen]="isMiniCartOpen"
+                        (closeCart)="isMiniCartOpen = false"
+                        />
                     <button class="btn-iniciar">
                         Iniciar sesión
                     </button>

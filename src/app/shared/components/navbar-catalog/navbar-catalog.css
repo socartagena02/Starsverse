@@ -19,10 +19,12 @@
 }
 
 .carrito-link {
+  background: transparent;
   color: #ffffff;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
+  border: none;
 }
 
 .carrito-link svg {
@@ -143,12 +145,13 @@
 
     .navbar-actions {
         flex-direction: column;
-        align-items: stretch;
+        align-items: center;
         gap: 12px;
     }
 
     .carrito-link {
         padding: 10px 0;
+        width: auto;
     }
 
     .btn-iniciar {

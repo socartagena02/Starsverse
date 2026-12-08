@@ -23,7 +23,10 @@
         </div>
         <div class="product-actions">
             @if (!isComingSoon) {
-                <button class="btn-add-cart" title="Añadir al carrito">
+                <button 
+                class="add-cart-btn" 
+                (click)="addToCart()"
+                [disabled]="!product.isAvailable || product.isCommingSoon">
                     <i class="bi bi-cart"></i>
                 </button>
             } @else {

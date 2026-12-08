@@ -1,7 +1,8 @@
-import { Component, Input } from "@angular/core";
+import { Component, Input, inject } from "@angular/core";
 import { CurrencyPipe } from "@angular/common";
 import { Products } from "../../../models/products-models";
 import { RouterLink } from "@angular/router";
+import { CartService } from "../../../services/cart.service";
 
 @Component({
     selector: 'app-product-card',
@@ -13,7 +14,8 @@ import { RouterLink } from "@angular/router";
 
 export class ProductCardComponent {
     @Input({ required: true }) product!: Products;
-    
+    private cartService = inject(CartService);
+
     get discountPercentage(): number {
         if (!this.product.precioOriginal || this.product.precioOriginal <= this.product.price){
             return 0;
@@ -24,5 +26,9 @@ export class ProductCardComponent {
     }
     get isComingSoon(): boolean {
         return this.product.isCommingSoon == true && this.product.isAvailable === false;
+    }
+
+    addToCart(): void {
+        this.cartService.addToCart(this.product);
     }
 }
